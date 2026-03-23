@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio Blog - Dark Mode</title>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#58a4b0', // Pacific Blue
+            bodyText: '#d8dbe2', // Alabaster Grey
+            charcoalBlue: '#373f51',
+            carbonBlack: '#1b1b1e',
+          },
+          borderRadius: {
+            'custom': '8px',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style data-purpose="typography">
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #d8dbe2; /* Alabaster Grey */
+      background-color: #1b1b1e; /* Carbon Black */
+    }
+    h1, h2, h3, h4, h5, h6 {
+      color: #58a4b0; /* Pacific Blue */
+      font-weight: 700;
+    }
+    .excerpt {
+      line-height: 1.7; /* Increased for readability in dark mode */
+      color: #d8dbe2;
+    }
+    .meta-text {
+      color: #373f51; /* Charcoal Blue */
+    }
+  </style>
+<style data-purpose="layout">
+    .blog-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .post-card:hover h2 {
+      opacity: 0.9;
+    }
+    ::selection {
+      background: #58a4b0;
+      color: #1b1b1e;
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+<!-- BEGIN: MainHeader -->
+<header class="bg-carbonBlack border-b border-charcoalBlue sticky top-0 z-10" data-purpose="navigation-header">
+<div class="max-w-6xl mx-auto px-4 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center space-x-2">
+<div class="w-8 h-8 bg-primary rounded-custom flex items-center justify-center text-carbonBlack font-bold">P</div>
+<span class="text-xl font-bold text-primary">Portfolio.Blog</span>
+</div>
+<!-- BEGIN: Navigation -->
+<nav class="flex items-center space-x-6 text-sm font-medium" data-purpose="main-nav">
+<a class="text-bodyText hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-primary border-b-2 border-primary pb-1" href="#">Blog</a>
+<a class="text-bodyText hover:text-primary transition-colors" href="#">Projects</a>
+<a class="text-bodyText hover:text-primary transition-colors" href="#">About</a>
+</nav>
+<!-- END: Navigation -->
+<!-- Search Bar -->
+<div class="relative" data-purpose="search-container">
+<input class="w-full md:w-64 pl-10 pr-4 py-2 bg-charcoalBlue border border-charcoalBlue rounded-custom text-sm text-bodyText placeholder-bodyText/50 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="Search posts..." type="text"/>
+<svg class="w-4 h-4 text-bodyText/50 absolute left-3 top-3" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+</div>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: HeroSection -->
+<section class="bg-carbonBlack py-12 md:py-20 border-b border-charcoalBlue" data-purpose="hero-title">
+<div class="blog-container px-4">
+<h1 class="text-4xl md:text-5xl mb-4 text-primary">Thoughts &amp; Insights</h1>
+<p class="text-lg text-bodyText/80 max-w-2xl">Exploring the intersection of design, code, and productivity. Updated weekly with deep dives and quick tips.</p>
+<!-- Category Tags -->
+<div class="flex flex-wrap gap-2 mt-8" data-purpose="category-filters">
+<button class="px-4 py-1.5 bg-primary text-carbonBlack rounded-full text-sm font-medium">All Posts</button>
+<button class="px-4 py-1.5 bg-charcoalBlue text-bodyText hover:bg-bodyText/10 rounded-full text-sm font-medium transition-colors">Design</button>
+<button class="px-4 py-1.5 bg-charcoalBlue text-bodyText hover:bg-bodyText/10 rounded-full text-sm font-medium transition-colors">Development</button>
+<button class="px-4 py-1.5 bg-charcoalBlue text-bodyText hover:bg-bodyText/10 rounded-full text-sm font-medium transition-colors">Typography</button>
+<button class="px-4 py-1.5 bg-charcoalBlue text-bodyText hover:bg-bodyText/10 rounded-full text-sm font-medium transition-colors">Workflow</button>
+</div>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: BlogList -->
+<main class="py-12 md:py-16">
+<div class="blog-container px-4 space-y-16">
+<!-- Post 1 -->
+<article class="post-card group" data-purpose="blog-post-item">
+<time class="text-sm font-semibold text-primary uppercase tracking-wider">October 24, 2023</time>
+<a class="block mt-2" href="#">
+<h2 class="text-2xl md:text-3xl transition-colors duration-200 mb-4">Mastering the Art of Semantic HTML for Better Accessibility</h2>
+</a>
+<p class="excerpt mb-6">
+          Understanding the semantic structure of your web pages isn't just about SEO; it's about making the web inclusive for everyone. In this guide, we dive deep into the most underused HTML5 elements and how they impact screen readers.
+        </p>
+<div class="flex items-center space-x-4">
+<span class="text-sm text-bodyText/40">8 min read</span>
+<a class="text-sm font-bold text-primary group-hover:underline underline-offset-4 decoration-primary decoration-2" href="#">Read Article →</a>
+</div>
+</article>
+<!-- Post 2 -->
+<article class="post-card group" data-purpose="blog-post-item">
+<time class="text-sm font-semibold text-primary uppercase tracking-wider">October 12, 2023</time>
+<a class="block mt-2" href="#">
+<h2 class="text-2xl md:text-3xl transition-colors duration-200 mb-4">Why Minimalist Typography is the Secret to User Retention</h2>
+</a>
+<p class="excerpt mb-6">
+          Less is more when it comes to reading on the screen. We explore how white space, line-height, and font pairing can significantly reduce cognitive load and keep your readers engaged for longer periods.
+        </p>
+<div class="flex items-center space-x-4">
+<span class="text-sm text-bodyText/40">5 min read</span>
+<a class="text-sm font-bold text-primary group-hover:underline underline-offset-4 decoration-primary decoration-2" href="#">Read Article →</a>
+</div>
+</article>
+<!-- Post 3 -->
+<article class="post-card group" data-purpose="blog-post-item">
+<time class="text-sm font-semibold text-primary uppercase tracking-wider">September 28, 2023</time>
+<a class="block mt-2" href="#">
+<h2 class="text-2xl md:text-3xl transition-colors duration-200 mb-4">A Developer's Guide to Color Theory and Saturation</h2>
+</a>
+<p class="excerpt mb-6">
+          Ever wondered why some UI colors feel "muddy" while others "pop"? This article breaks down the technical side of HSL color systems and how to build a cohesive brand palette without being a full-time designer.
+        </p>
+<div class="flex items-center space-x-4">
+<span class="text-sm text-bodyText/40">12 min read</span>
+<a class="text-sm font-bold text-primary group-hover:underline underline-offset-4 decoration-primary decoration-2" href="#">Read Article →</a>
+</div>
+</article>
+<!-- Post 4 -->
+<article class="post-card group" data-purpose="blog-post-item">
+<time class="text-sm font-semibold text-primary uppercase tracking-wider">September 15, 2023</time>
+<a class="block mt-2" href="#">
+<h2 class="text-2xl md:text-3xl transition-colors duration-200 mb-4">Speeding Up Your Workflow with Tailwind CSS Customization</h2>
+</a>
+<p class="excerpt mb-6">
+          Utility-first CSS is a game changer, but the real power lies in the configuration. Learn how to extend themes, add custom variants, and optimize your production bundle for lightning-fast sites.
+        </p>
+<div class="flex items-center space-x-4">
+<span class="text-sm text-bodyText/40">10 min read</span>
+<a class="text-sm font-bold text-primary group-hover:underline underline-offset-4 decoration-primary decoration-2" href="#">Read Article →</a>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="blog-container px-4 mt-20 flex justify-center border-t border-charcoalBlue pt-12" data-purpose="pagination">
+<nav class="flex space-x-2">
+<a class="px-4 py-2 bg-charcoalBlue border border-charcoalBlue rounded-custom text-sm font-medium text-bodyText/60 hover:text-bodyText hover:bg-charcoalBlue/80" href="#">Previous</a>
+<a class="px-4 py-2 bg-primary text-carbonBlack rounded-custom text-sm font-medium" href="#">1</a>
+<a class="px-4 py-2 bg-charcoalBlue border border-charcoalBlue rounded-custom text-sm font-medium text-bodyText/60 hover:text-bodyText hover:bg-charcoalBlue/80" href="#">2</a>
+<a class="px-4 py-2 bg-charcoalBlue border border-charcoalBlue rounded-custom text-sm font-medium text-bodyText/60 hover:text-bodyText hover:bg-charcoalBlue/80" href="#">3</a>
+<a class="px-4 py-2 bg-charcoalBlue border border-charcoalBlue rounded-custom text-sm font-medium text-bodyText/60 hover:text-bodyText hover:bg-charcoalBlue/80" href="#">Next</a>
+</nav>
+</div>
+</main>
+<!-- END: BlogList -->
+<!-- BEGIN: Footer -->
+<footer class="bg-carbonBlack border-t border-charcoalBlue py-12 mt-12" data-purpose="site-footer">
+<div class="max-w-6xl mx-auto px-4">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div>
+<p class="text-sm text-bodyText/40">© 2023 Portfolio Blog. Built with precision and care.</p>
+</div>
+<div class="flex space-x-6 text-sm">
+<a class="text-bodyText/40 hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="text-bodyText/40 hover:text-primary transition-colors" href="#">GitHub</a>
+<a class="text-bodyText/40 hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="text-bodyText/40 hover:text-primary transition-colors" href="#">RSS Feed</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+</body></html>

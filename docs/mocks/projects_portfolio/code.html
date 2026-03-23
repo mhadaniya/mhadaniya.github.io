@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio Projects</title>
+<!-- Tailwind CSS CDN with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#59a5b1',
+            powderBlue: '#a9bcd0',
+            charcoalBlue: '#373f51',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'custom': '8px', // ROUND_EIGHT
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-layout-styles">
+    body {
+      background-color: #f8fafc;
+      font-family: 'Inter', sans-serif;
+    }
+    .project-card {
+      border: 1px solid #a9bcd0;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 15px -3px rgba(55, 63, 81, 0.1), 0 4px 6px -2px rgba(55, 63, 81, 0.05);
+    }
+    .tag {
+      background-color: rgba(169, 188, 208, 0.2);
+      color: #373f51;
+    }
+  </style>
+</head>
+<body class="text-charcoalBlue antialiased">
+<!-- BEGIN: MainHeader -->
+<header class="bg-white border-b border-powderBlue sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary rounded-custom flex items-center justify-center text-white font-bold">P</div>
+<span class="font-bold text-xl tracking-tight">Portfolio</span>
+</div>
+<nav class="hidden md:flex space-x-8 text-sm font-medium">
+<a class="text-charcoalBlue hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-primary border-b-2 border-primary pb-1" href="#">Projects</a>
+<a class="text-charcoalBlue hover:text-primary transition-colors" href="#">Resume</a>
+<a class="text-charcoalBlue hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<button class="md:hidden p-2 text-charcoalBlue">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: HeroSection -->
+<section class="py-12 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-3xl">
+<h1 class="text-4xl font-extrabold text-charcoalBlue sm:text-5xl">Selected Projects</h1>
+<p class="mt-4 text-xl text-slate-600">A collection of my recent work in software development, data science, and web applications.</p>
+</div>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: ProjectsGrid -->
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project Card 1 -->
+<article class="project-card bg-white rounded-custom overflow-hidden flex flex-col" data-purpose="project-item">
+<div class="h-48 bg-slate-100 overflow-hidden">
+<img alt="Predictive Analytics Dashboard" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRhwHZ_8NR59MKxjCKMrcmNLlFzEUUvJqK7R8ASqKynCidYVw9A-zghqBdKBcCu4XsTj1vd0g-2F_ZMG9AeTa7ghuEoX9YK_2gSux27GlJRwlq-8ATpihLaLOWZN6-y3FjtQVwabucidX2ws7pf2u8uhgNjDAfjD-DJ2F2cMNI6W_B3W4sf-aLew7ynP2kx7Hk0wN0FOK5fWONsJRiP0CHMw1cmLo0C0Xgzb-XzbZEKPc9z0g0bkFlAbtdVqgSJsy0ZVm2qDrRpQ"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h2 class="text-xl font-bold mb-2">Predictive Analytics Dashboard</h2>
+<p class="text-slate-600 mb-4 text-sm leading-relaxed">
+            A comprehensive dashboard built to visualize historical sales data and forecast future performance using machine learning models.
+          </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">Python</span>
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">React</span>
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">Scikit-Learn</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<a class="text-primary font-semibold text-sm hover:underline flex items-center gap-1" href="#">
+              View Demo
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</a>
+<a class="text-charcoalBlue hover:text-primary" href="#">
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+</svg>
+</a>
+</div>
+</div>
+</article>
+<!-- Project Card 2 -->
+<article class="project-card bg-white rounded-custom overflow-hidden flex flex-col" data-purpose="project-item">
+<div class="h-48 bg-slate-100 overflow-hidden">
+<img alt="Secure E-Commerce API" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmsjzt-Tkb-37OuVecFwPidd9veVvRrp8-N9yjZ7mN2HW3tjECrWGsCkSXcWumJXKb7ds3rFoAPFo3Py-xJtNZoAPPJkMgtavA0HDppvmGA0SZIFuAfwvXN-DF2eyZYCcyClJbA4UmKmxWuYrlwilsj9m6S8k_i-7W5SByI3jjsWswQhEioHTjWaS2cRJlKs0DOK0mNRtbh1QGtdHPSz-U5gCMY8tm0yMge3_rf9BfgO7BTigYkhfWP049iBexX6lhkCgpFDeMDg"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h2 class="text-xl font-bold mb-2">Secure E-Commerce API</h2>
+<p class="text-slate-600 mb-4 text-sm leading-relaxed">
+            A RESTful backend service for e-commerce platforms focusing on high security standards, JWT authentication, and automated testing.
+          </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">Node.js</span>
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">MongoDB</span>
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">Docker</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<a class="text-primary font-semibold text-sm hover:underline flex items-center gap-1" href="#">
+              Read Documentation
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</a>
+<a class="text-charcoalBlue hover:text-primary" href="#">
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+</svg>
+</a>
+</div>
+</div>
+</article>
+<!-- Project Card 3 -->
+<article class="project-card bg-white rounded-custom overflow-hidden flex flex-col" data-purpose="project-item">
+<div class="h-48 bg-slate-100 overflow-hidden">
+<img alt="Real-time Object Detection" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGRz9jmzu35cqYIgrU9A3GmH7__1fgPWwcOikIBRpYbVzP8TAn15uP2yHLjrg4KhpSBra8hrJ6CIOXOObiEVIntgox7uHfy5GV_MZtVxxJBHbe_jVmAhzn_0kYJ-HTezWtuXmD1SUxQ1Lmc4NC8T5Gdw7eUB35skzOrSh6VJhAte1SE50PwXguk-dwQvPW8I8etaTO4EYjMlMMCW6rsX1cUcQbL2DPdd1ORFlsu8nBGfDUCifYgtyEVcN3rlcLKeqC4oWBBsx3qg"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h2 class="text-xl font-bold mb-2">Real-time Object Detection</h2>
+<p class="text-slate-600 mb-4 text-sm leading-relaxed">
+            Implementing YOLOv5 for high-speed object detection in video streams, optimized for edge computing devices and mobile hardware.
+          </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">PyTorch</span>
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">OpenCV</span>
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">C++</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<a class="text-primary font-semibold text-sm hover:underline flex items-center gap-1" href="#">
+              Watch Demo
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</a>
+<a class="text-charcoalBlue hover:text-primary" href="#">
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+</svg>
+</a>
+</div>
+</div>
+</article>
+<!-- Project Card 4 -->
+<article class="project-card bg-white rounded-custom overflow-hidden flex flex-col" data-purpose="project-item">
+<div class="h-48 bg-slate-100 overflow-hidden">
+<img alt="Fitness Tracking App" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXxxS3epJIeCJ6fSscIywD-R1g7q6gIqNQQ05E-2poJTubbED3T_Se6zJrMgcHXfu45Wm1oRi79bzNdXiwXGIvPGlpaxP3EgDjFqAaXp02mgGkpWuKKTJooZSn8CjJSaGJl-KNr0uJ_vPXhHDdgWDWIJLOQJUDhGZnkyc6la95TrWB5t9ndajXIhzaR9eBb_5ohc11soKoMa5k2XLUbOUYMx-81pS1NGM4JfbfKJOsJCWLOB8hpSEbcmdbzOMHM_VrkAT85927UQ"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h2 class="text-xl font-bold mb-2">Fitness Tracking Mobile App</h2>
+<p class="text-slate-600 mb-4 text-sm leading-relaxed">
+            A cross-platform mobile application for tracking workouts, nutrition, and personal goals with social integration features.
+          </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">Flutter</span>
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">Firebase</span>
+<span class="tag px-3 py-1 rounded-full text-xs font-semibold">Dart</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<a class="text-primary font-semibold text-sm hover:underline flex items-center gap-1" href="#">
+              App Store
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</a>
+<a class="text-charcoalBlue hover:text-primary" href="#">
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- END: ProjectsGrid -->
+<!-- BEGIN: MainFooter -->
+<footer class="bg-charcoalBlue text-white py-12 mt-12">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div>
+<h3 class="text-xl font-bold mb-2">Let's build something together.</h3>
+<p class="text-powderBlue">Open for collaborations and new opportunities.</p>
+</div>
+<div class="flex gap-4">
+<a class="bg-primary hover:bg-opacity-90 transition-all text-white px-6 py-3 rounded-custom font-medium" href="#">Contact Me</a>
+<a class="border border-powderBlue hover:bg-white hover:text-charcoalBlue transition-all text-white px-6 py-3 rounded-custom font-medium" href="#">Download Resume</a>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-slate-700 flex flex-col md:flex-row justify-between items-center text-sm text-powderBlue">
+<p>© 2023 Portfolio. All rights reserved.</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="hover:text-white" href="#">LinkedIn</a>
+<a class="hover:text-white" href="#">Twitter</a>
+<a class="hover:text-white" href="#">GitHub</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- END: MainFooter -->
+</body></html>

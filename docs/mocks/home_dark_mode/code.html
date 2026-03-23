@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio | Academic &amp; Researcher</title>
+<!-- Tailwind CSS CDN with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter -->
+<link as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="preload"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              alabaster: '#d8dbe2',
+              charcoal: '#373f51',
+              pacific: '#58a4b0',
+              carbon: '#1b1b1e',
+              custom: '#59a5b1'
+            }
+          },
+          borderRadius: {
+            'theme': '8px', // Based on ROUND_EIGHT
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="layout-styles">
+    body {
+      background-color: #1b1b1e; /* Carbon Black */
+      color: #d8dbe2; /* Alabaster Grey */
+      font-family: 'Inter', sans-serif;
+    }
+    .hover-link {
+      transition: color 0.2s ease-in-out;
+    }
+    .hover-link:hover {
+      color: #58a4b0; /* Pacific Blue */
+    }
+    .section-spacing {
+      padding-top: 5rem;
+      padding-bottom: 5rem;
+    }
+  </style>
+</head>
+<body class="antialiased text-brand-alabaster bg-brand-carbon">
+<!-- BEGIN: MainHeader -->
+<header class="sticky top-0 z-50 bg-brand-carbon/80 backdrop-blur-md border-b border-brand-charcoal">
+<nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+<!-- Site Logo/Name -->
+<div class="text-xl font-bold tracking-tight">
+<a class="text-brand-alabaster" href="#">PORTFOLIO</a>
+</div>
+<!-- Navigation Links -->
+<ul class="flex space-x-8 font-medium text-sm uppercase tracking-wide">
+<li><a class="hover-link" href="#">Home</a></li>
+<li><a class="hover-link" href="#">Research</a></li>
+<li><a class="hover-link" href="#">Projects</a></li>
+<li><a class="hover-link" href="#">Blog</a></li>
+</ul>
+</nav>
+</header>
+<!-- END: MainHeader -->
+<main>
+<!-- BEGIN: AboutMeSection -->
+<section class="section-spacing max-w-6xl mx-auto px-6" id="about">
+<div class="flex flex-col md:flex-row items-start gap-12">
+<!-- Profile Sidebar -->
+<aside class="w-full md:w-1/3 flex flex-col items-center md:items-start" data-purpose="profile-card">
+<div class="w-64 h-64 bg-brand-charcoal rounded-theme overflow-hidden mb-6 shadow-sm border border-brand-charcoal">
+<!-- Headshot Placeholder -->
+<img alt="Profile Headshot" class="w-full h-full object-cover opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKMqgONlfLL10USnj9TLGFyZzAAHcbD_HolfeJhUQoIGJmfGKxe_x1uh-BTzc9Xz8gJCFz0F7aaZskWReeOrmDSOAUeLsyQGH3ldvg0qYSwb9AfrfmOfDQR-D_O9PJ2r17HwE18ZUcTuoQXThuPewEZc_788lnStTO74Yj32oAwgyF8kOLlY1tjShB8WSscUfGc7GTIqLJp26PiOr6_S7SXQCzmH3_9SoND-NG2gXpi66a90bgMa2-Wz3IRcEBqRtKiFdfNUk7lw"/>
+</div>
+<div class="text-center md:text-left">
+<h1 class="text-3xl font-bold mb-2">Jane Doe</h1>
+<p class="text-brand-pacific font-semibold mb-4">Postdoctoral Researcher</p>
+<p class="text-sm text-brand-alabaster/70 leading-relaxed mb-6">
+              Focusing on Human-Computer Interaction and Semantic Web technologies.
+            </p>
+<!-- Contact Quick Links -->
+<div class="flex flex-col gap-2 text-sm">
+<a class="flex items-center gap-2 hover-link" href="mailto:contact@example.com">
+<span class="w-4 h-4 bg-brand-charcoal rounded-full flex items-center justify-center text-[10px]">✉</span> 
+                contact@example.com
+              </a>
+<p class="flex items-center gap-2">
+<span class="w-4 h-4 bg-brand-charcoal rounded-full flex items-center justify-center text-[10px]">📍</span> 
+                San Francisco, CA
+              </p>
+</div>
+</div>
+</aside>
+<!-- Biography Content -->
+<article class="w-full md:w-2/3" data-purpose="biography-content">
+<h2 class="text-2xl font-bold mb-6 border-b-2 border-brand-pacific inline-block pb-1 text-brand-alabaster">About Me</h2>
+<div class="prose prose-invert prose-slate max-w-none text-brand-alabaster/80 leading-relaxed">
+<p class="mb-4">
+              I am a dedicated researcher and developer passionate about creating intuitive digital experiences. My work sits at the intersection of academic rigor and practical application, aiming to solve complex data visualization challenges for modern web platforms.
+            </p>
+<p class="mb-4">
+              Currently, I am investigating how semantic web structures can improve accessibility in decentralized data stores. My background spans across software engineering and cognitive science, providing me with a unique lens to approach user-centered design and systemic architecture.
+            </p>
+<p>
+              Outside of the lab, I enjoy contributing to open-source projects, writing about emerging tech trends on my blog, and hiking through the Pacific Northwest.
+            </p>
+</div>
+<!-- Highlight Cards -->
+<div class="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="p-4 bg-brand-charcoal border border-brand-charcoal rounded-theme">
+<h3 class="font-bold text-brand-alabaster mb-1">Education</h3>
+<p class="text-sm text-brand-alabaster/70">Ph.D. in Computer Science<br/>Stanford University</p>
+</div>
+<div class="p-4 bg-brand-charcoal border border-brand-charcoal rounded-theme">
+<h3 class="font-bold text-brand-alabaster mb-1">Interests</h3>
+<p class="text-sm text-brand-alabaster/70">Knowledge Graphs, UI/UX, Distributed Systems</p>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- END: AboutMeSection -->
+<!-- BEGIN: LatestUpdates -->
+<section class="bg-brand-charcoal text-brand-alabaster section-spacing" id="updates">
+<div class="max-w-6xl mx-auto px-6">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="text-3xl font-bold">Latest Updates</h2>
+<p class="text-brand-alabaster/60 mt-2">What I've been working on recently.</p>
+</div>
+<a class="text-brand-pacific font-medium hover:underline" href="#">View Archive →</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Update Item 1 -->
+<div class="group" data-purpose="update-card">
+<span class="text-xs font-bold text-brand-pacific uppercase tracking-widest">Research</span>
+<h3 class="text-xl font-semibold mt-2 group-hover:text-brand-pacific transition-colors">
+<a href="#">Published: "Navigating Data Voids in Neural Networks"</a>
+</h3>
+<p class="text-brand-alabaster/70 text-sm mt-3 line-clamp-2">
+              Our latest paper exploring edge cases in large language models has been accepted to ICML 2024.
+            </p>
+<time class="block mt-4 text-xs text-brand-alabaster/40 italic">May 12, 2024</time>
+</div>
+<!-- Update Item 2 -->
+<div class="group" data-purpose="update-card">
+<span class="text-xs font-bold text-brand-pacific uppercase tracking-widest">Project</span>
+<h3 class="text-xl font-semibold mt-2 group-hover:text-brand-pacific transition-colors">
+<a href="#">Released OpenSource v2.1 of GraphVis Library</a>
+</h3>
+<p class="text-brand-alabaster/70 text-sm mt-3 line-clamp-2">
+              A major update focusing on performance optimizations for massive datasets using WebGL.
+            </p>
+<time class="block mt-4 text-xs text-brand-alabaster/40 italic">April 28, 2024</time>
+</div>
+<!-- Update Item 3 -->
+<div class="group" data-purpose="update-card">
+<span class="text-xs font-bold text-brand-pacific uppercase tracking-widest">Blog</span>
+<h3 class="text-xl font-semibold mt-2 group-hover:text-brand-pacific transition-colors">
+<a href="#">The Future of Semantic CSS in 2025</a>
+</h3>
+<p class="text-brand-alabaster/70 text-sm mt-3 line-clamp-2">
+              Reflecting on how container queries and new selectors are changing the way we structure web content.
+            </p>
+<time class="block mt-4 text-xs text-brand-alabaster/40 italic">March 15, 2024</time>
+</div>
+</div>
+</div>
+</section>
+<!-- END: LatestUpdates -->
+</main>
+<!-- BEGIN: Footer -->
+<footer class="bg-brand-carbon border-t border-brand-charcoal py-12">
+<div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+<!-- Copyright Info -->
+<div class="text-sm text-brand-alabaster/50 order-2 md:order-1">
+        © 2024 Jane Doe. Built with academic focus and minimalist design.
+      </div>
+<!-- Social Links -->
+<div class="flex items-center gap-6 order-1 md:order-2" data-purpose="social-links">
+<a class="text-brand-alabaster/80 hover:text-brand-pacific transition-colors" href="#" title="Twitter">
+<svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg>
+</a>
+<a class="text-brand-alabaster/80 hover:text-brand-pacific transition-colors" href="#" title="GitHub">
+<svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+</a>
+<a class="text-brand-alabaster/80 hover:text-brand-pacific transition-colors" href="#" title="LinkedIn">
+<svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+</body></html>

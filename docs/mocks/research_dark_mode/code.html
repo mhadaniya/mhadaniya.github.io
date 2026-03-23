@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Research Portfolio</title>
+<!-- Load Inter Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Load Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration for Theme Customization -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'carbon-black': '#1b1b1e',
+            'charcoal-blue': '#373f51',
+            'alabaster-grey': '#d8dbe2',
+            'pacific-blue': '#58a4b0',
+            'brand-primary': '#58a4b0',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'custom': '8px',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-typography">
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #d8dbe2;
+    }
+    .citation {
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .publication-year {
+      font-weight: 600;
+      min-width: 60px;
+    }
+  </style>
+</head>
+<body class="bg-carbon-black min-h-screen">
+<!-- BEGIN: MainHeader -->
+<header class="border-b border-gray-800 sticky top-0 bg-carbon-black/90 backdrop-blur-md z-50">
+<div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+<div class="text-xl font-bold text-alabaster-grey tracking-tight" data-purpose="branding">
+        RESEARCH<span class="text-pacific-blue">PORTFOLIO</span>
+</div>
+<nav class="flex space-x-8 text-sm font-medium text-gray-400">
+<a class="hover:text-pacific-blue transition-colors" href="#">Home</a>
+<a class="text-pacific-blue border-b-2 border-pacific-blue pb-1" href="#">Research</a>
+<a class="hover:text-pacific-blue transition-colors" href="#">CV</a>
+<a class="hover:text-pacific-blue transition-colors" href="#">Contact</a>
+</nav>
+</div>
+</header>
+<!-- END: MainHeader -->
+<main class="max-w-5xl mx-auto px-6 py-12">
+<!-- BEGIN: ResearchInterests -->
+<section class="mb-16" id="interests">
+<h2 class="text-3xl font-bold text-alabaster-grey mb-8">Research Interests</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Interest Card 1 -->
+<div class="p-6 bg-charcoal-blue rounded-custom border-l-4 border-pacific-blue" data-purpose="interest-card">
+<h3 class="font-semibold text-lg text-alabaster-grey mb-2">Machine Learning</h3>
+<p class="text-gray-300 text-sm leading-relaxed">Focusing on robust optimization and interpretability in deep neural architectures for medical diagnostics.</p>
+</div>
+<!-- Interest Card 2 -->
+<div class="p-6 bg-charcoal-blue rounded-custom border-l-4 border-pacific-blue" data-purpose="interest-card">
+<h3 class="font-semibold text-lg text-alabaster-grey mb-2">Human-Computer Interaction</h3>
+<p class="text-gray-300 text-sm leading-relaxed">Exploring multi-modal interfaces that enhance accessibility for aging populations in smart-home environments.</p>
+</div>
+<!-- Interest Card 3 -->
+<div class="p-6 bg-charcoal-blue rounded-custom border-l-4 border-pacific-blue" data-purpose="interest-card">
+<h3 class="font-semibold text-lg text-alabaster-grey mb-2">Data Ethics</h3>
+<p class="text-gray-300 text-sm leading-relaxed">Investigating the societal impacts of algorithmic bias and developing frameworks for transparent data collection.</p>
+</div>
+</div>
+</section>
+<!-- END: ResearchInterests -->
+<!-- BEGIN: ActiveProjects -->
+<section class="mb-16" id="active-projects">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-3xl font-bold text-alabaster-grey">Active Projects</h2>
+<span class="px-3 py-1 bg-pacific-blue/20 text-pacific-blue text-xs font-bold uppercase tracking-wider rounded-full">Current Work</span>
+</div>
+<div class="space-y-4">
+<!-- Project 1 -->
+<div class="group p-6 border border-gray-800 rounded-custom hover:bg-charcoal-blue/50 transition-all bg-charcoal-blue/30" data-purpose="project-item">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h3 class="text-xl font-semibold text-alabaster-grey group-hover:text-pacific-blue transition-colors">Project Omni: Adaptive Visualization Engines</h3>
+<p class="mt-2 text-gray-400">Developing a low-latency rendering engine for high-dimensional scientific datasets. Sponsored by the National Science Foundation.</p>
+</div>
+<div class="shrink-0">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-900/30 text-green-400">
+                In Progress
+              </span>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group p-6 border border-gray-800 rounded-custom hover:bg-charcoal-blue/50 transition-all bg-charcoal-blue/30" data-purpose="project-item">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h3 class="text-xl font-semibold text-alabaster-grey group-hover:text-pacific-blue transition-colors">Cross-Platform Neural Integration</h3>
+<p class="mt-2 text-gray-400">Collaborative research with the OpenData initiative to standardize API interfaces for decentralized ML models.</p>
+</div>
+<div class="shrink-0">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-900/30 text-green-400">
+                Pilot Phase
+              </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: ActiveProjects -->
+<!-- BEGIN: PublicationsList -->
+<section class="mb-16" id="publications">
+<h2 class="text-3xl font-bold text-alabaster-grey mb-8">Selected Publications</h2>
+<div class="space-y-8">
+<!-- Year Group 2023 -->
+<div data-purpose="publication-year-group">
+<div class="flex items-start gap-6">
+<div class="publication-year text-pacific-blue text-xl pt-1">2023</div>
+<div class="flex-1 space-y-6">
+<!-- Citation 1 -->
+<div class="citation text-gray-300" data-purpose="academic-citation">
+<span class="font-semibold text-alabaster-grey">Doe, J.</span>, Smith, A., &amp; Lee, K. (2023). 
+                <span class="italic text-alabaster-grey">The Efficacy of Transformer-based Models in Real-time Signal Processing.</span> 
+                Journal of Computational Science, 45(2), 112-128. 
+                <a class="text-pacific-blue hover:underline ml-2" href="#">[DOI]</a>
+<a class="text-pacific-blue hover:underline ml-2" href="#">[PDF]</a>
+</div>
+<!-- Citation 2 -->
+<div class="citation text-gray-300" data-purpose="academic-citation">
+<span class="font-semibold text-alabaster-grey">Doe, J.</span> (2023). 
+                <span class="italic text-alabaster-grey">Ethics in Automated Decision Systems: A Multi-disciplinary Review.</span> 
+                Presented at the International Conference on AI &amp; Ethics (ICAE), London, UK.
+                <a class="text-pacific-blue hover:underline ml-2" href="#">[Poster]</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Year Group 2022 -->
+<div data-purpose="publication-year-group">
+<div class="flex items-start gap-6">
+<div class="publication-year text-pacific-blue text-xl pt-1">2022</div>
+<div class="flex-1 space-y-6">
+<!-- Citation 3 -->
+<div class="citation text-gray-300" data-purpose="academic-citation">
+                Williams, R., <span class="font-semibold text-alabaster-grey">Doe, J.</span>, &amp; Tan, M. (2022). 
+                <span class="italic text-alabaster-grey">Synthesizing User Behavior in Virtual Environments.</span> 
+                ACM Transactions on Computer-Human Interaction, 12(4), Article 22.
+                <a class="text-pacific-blue hover:underline ml-2" href="#">[DOI]</a>
+</div>
+<!-- Citation 4 -->
+<div class="citation text-gray-300" data-purpose="academic-citation">
+<span class="font-semibold text-alabaster-grey">Doe, J.</span>, &amp; Chen, L. (2022). 
+                <span class="italic text-alabaster-grey">Scalability Challenges in Federated Learning Networks.</span> 
+                IEEE Communications Magazine, 60(8), 54-60.
+                <a class="text-pacific-blue hover:underline ml-2" href="#">[PDF]</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Year Group 2021 -->
+<div data-purpose="publication-year-group">
+<div class="flex items-start gap-6">
+<div class="publication-year text-pacific-blue text-xl pt-1">2021</div>
+<div class="flex-1">
+<!-- Citation 5 -->
+<div class="citation text-gray-300" data-purpose="academic-citation">
+<span class="font-semibold text-alabaster-grey">Doe, J.</span> (2021). 
+                <span class="italic text-alabaster-grey">Foundations of Modern Data Structures.</span> 
+                Academic Press, New York. ISBN: 978-3-16-148410-0.
+                <a class="text-pacific-blue hover:underline ml-2" href="#">[Book Link]</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: PublicationsList -->
+</main>
+<!-- BEGIN: Footer -->
+<footer class="bg-charcoal-blue mt-20 py-12">
+<div class="max-w-5xl mx-auto px-6 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-6">
+<div>
+<p class="text-gray-400 text-sm">© 2024 Researcher Portfolio • Academic Research &amp; Development</p>
+</div>
+<div class="flex space-x-6 text-gray-400 text-sm">
+<a class="hover:text-pacific-blue transition-colors" href="#">Google Scholar</a>
+<a class="hover:text-pacific-blue transition-colors" href="#">ORCID</a>
+<a class="hover:text-pacific-blue transition-colors" href="#">ResearchGate</a>
+<a class="hover:text-pacific-blue transition-colors" href="#">LinkedIn</a>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+</body></html>
