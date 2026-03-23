@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+
+  --color-brand-alabaster: #d8dbe2;
+  --color-brand-pacific: #58a4b0;
+  --color-brand-carbon: #1b1b1e;
+
+  --radius-theme: 8px;
+}
